@@ -1,0 +1,85 @@
+{
+  "ClassName": "Folder",
+  "Children": [
+    {
+      "Name": "ButtonPurchased",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "CashChanged",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "DeveloperActionResult",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "IncomeTickEarned",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "ManualMineActivated",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "PurchaseFailed",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RebirthCompleted",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RebirthFailed",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RequestRebirth",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RequestDeveloperAction",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RequestRngLayerUnlock",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RequestRngManualRoll",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RequestSaveSlot",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RequestUpgradePurchase",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RngActionResult",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "SaveSlotLoadFailed",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "SaveSlotSelected",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "SaveSlotsSnapshot",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "UpgradePurchaseFailed",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "UpgradePurchased",
+      "ClassName": "RemoteEvent"
+    }
+  ]
+}

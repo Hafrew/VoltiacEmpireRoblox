@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+Packages/
+DevPackages/
+ServerPackages/
+sourcemap.json
+node_modules
+.claude/

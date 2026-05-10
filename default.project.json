@@ -1,0 +1,56 @@
+{
+  "name": "Voltiac Empire",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "$ignoreUnknownInstances": true,
+      "VoltiacLoadingClient": {
+        "$path": "src/client/VoltiacLoadingClient.client.luau"
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "TycoonShared": {
+        "$path": "src/shared/TycoonShared"
+      },
+      "Packages": {
+        "$path": "Packages"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "TycoonServer": {
+        "$path": "src/server/TycoonServer"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "VoltiacPromptClient": {
+          "$path": "src/client/VoltiacPromptClient.client.luau"
+        }
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$ignoreUnknownInstances": true
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$ignoreUnknownInstances": true
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "$ignoreUnknownInstances": true,
+      "VoltiacHud": {
+        "$path": "src/client/VoltiacHud"
+      },
+      "VoltiacSaveSlots": {
+        "$path": "src/client/VoltiacSaveSlots"
+      }
+    }
+  }
+}
